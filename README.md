@@ -3,6 +3,7 @@
 Програма вимірює вологість ґрунту за допомогою ємнісного датчика
 Capacitive Soil Moisture Sensor v1.2 і відображає результат у відсотках
 на екрані Лілки.
+
 <img width="566" height="240" alt="Діаграма без назви-Сторінка-6 drawio" src="https://github.com/user-attachments/assets/4679288e-c211-46ec-a5f8-a3f80b412869" />
 
 

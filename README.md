@@ -6,6 +6,8 @@ Capacitive Soil Moisture Sensor v1.2 і відображає результат 
 
 <img width="566" height="240" alt="Діаграма без назви-Сторінка-6 drawio" src="https://github.com/user-attachments/assets/4679288e-c211-46ec-a5f8-a3f80b412869" />
 
+<img width="3771" height="2927" alt="IMG_5962" src="https://github.com/user-attachments/assets/8b9259b0-9515-4a18-a5e3-35fe649588fc" />
+
 
 ## Два типи датчиків вологості ґрунту
 
